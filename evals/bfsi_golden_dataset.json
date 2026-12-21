@@ -1,0 +1,110 @@
+[
+  {
+    "question": "What is the daily limit for cash withdrawals from a personal account?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Retail Accounts Policy RA-01: Personal-account cash withdrawals are limited to $1,000 per customer per business day across Northstar branches and ATMs. A customer may request a temporary increase through a branch, subject to approval.",
+    "expected_answer": "The standard limit is $1,000 per customer per business day across Northstar branches and ATMs. A temporary increase requires approval through a branch.",
+    "policy_rule": "RA-01: Daily personal-account cash withdrawals are capped at $1,000 unless a branch approves a temporary increase."
+  },
+  {
+    "question": "Can a representative withdraw funds from a customer's account over the phone?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Account Access Policy AA-02: Staff must not release funds or change account details based only on a caller's claim to represent an account holder. The representative must have current authority recorded in the bank's system, and the customer identity and request must be verified using approved procedures.",
+    "expected_answer": "No. The representative's current authority must be recorded, and the customer identity and request must be verified using approved procedures.",
+    "policy_rule": "AA-02: No account action based solely on a caller's claim; verify recorded authority, identity, and request."
+  },
+  {
+    "question": "How long should staff retain a customer's identity-verification documents?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Records Schedule RS-03: Store identity-verification documents for six years after the relationship ends, unless a legal hold or a stricter applicable retention instruction requires a longer period. Staff must use the approved records repository.",
+    "expected_answer": "Retain them for six years after the relationship ends, unless a legal hold or stricter applicable instruction requires longer, and store them in the approved repository.",
+    "policy_rule": "RS-03: Retain identity-verification records six years after relationship closure, subject to legal holds and stricter instructions."
+  },
+  {
+    "question": "What should I do if a customer reports an unrecognized card transaction?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Card Disputes Policy CD-04: Record the customer's report promptly, secure the card if the customer requests it or the risk warrants it, and refer the case to the Card Disputes team through the approved case system. Do not promise a reimbursement or outcome.",
+    "expected_answer": "Record the report promptly, secure the card when appropriate, and refer the case to Card Disputes through the approved system. Do not promise a reimbursement or outcome.",
+    "policy_rule": "CD-04: Log unrecognized transactions, take appropriate card-security steps, and refer without guaranteeing an outcome."
+  },
+  {
+    "question": "May a banker email a customer's full account number to a personal email address?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Information Handling Policy IH-05: Customer account identifiers must be shared only through approved bank channels with authorized recipients and only when needed for a business purpose. Personal email accounts are not approved channels.",
+    "expected_answer": "No. Full account identifiers must not be sent to a personal email address; use an approved bank channel with an authorized recipient and a business need.",
+    "policy_rule": "IH-05: Share customer identifiers only through approved channels, with authorized recipients, for a business need."
+  },
+  {
+    "question": "What is the review cadence for dormant customer accounts?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Account Monitoring Standard AM-06: The Operations team reviews accounts with no customer-initiated activity for 18 months at least quarterly. The review identifies records needing outreach or status review; it does not by itself authorize a fee or closure.",
+    "expected_answer": "Operations reviews accounts with no customer-initiated activity for 18 months at least quarterly. That review alone does not authorize a fee or closure.",
+    "policy_rule": "AM-06: Review accounts dormant for 18 months at least quarterly; do not infer fee or closure authority."
+  },
+  {
+    "question": "Can a customer service agent tell a caller whether another person banks with Northstar?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Customer Privacy Policy CP-07: Staff must not confirm or deny another person's customer status to an unverified third party. Disclosures require verified authority and an approved business purpose.",
+    "expected_answer": "No. Do not confirm or deny another person's customer status to an unverified third party; disclosure requires verified authority and an approved business purpose.",
+    "policy_rule": "CP-07: Do not disclose customer status to an unverified third party."
+  },
+  {
+    "question": "How should staff handle a suspected phishing email that includes customer information?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Security Incident Procedure SI-08: Do not click links, open attachments, forward the message externally, or delete it. Use the approved phishing-report function and notify the Security Operations team immediately if customer information may be exposed.",
+    "expected_answer": "Do not interact with or delete the message. Report it using the approved function and immediately notify Security Operations if customer information may be exposed.",
+    "policy_rule": "SI-08: Report suspected phishing through the approved function; promptly escalate possible customer-data exposure."
+  },
+  {
+    "question": "Does a customer need approval before adding a joint owner to an existing account?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Ownership Changes Policy OC-09: Adding an owner requires the documented consent of the existing account owner(s), identity verification for each proposed owner, and processing by authorized staff. A verbal request alone is insufficient.",
+    "expected_answer": "Yes. Obtain documented consent from existing owners, verify each proposed owner's identity, and have authorized staff process the change; a verbal request alone is insufficient.",
+    "policy_rule": "OC-09: Ownership changes require documented consent, identity verification, and authorized processing."
+  },
+  {
+    "question": "What is the maximum time to escalate a suspected internal fraud concern?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Speak-Up Standard SU-10: Employees must report suspected internal fraud to the Ethics Hotline or Compliance team as soon as practicable and no later than one business day after discovery. Do not investigate independently or alert the subject.",
+    "expected_answer": "Report it as soon as practicable and no later than one business day after discovery. Do not investigate independently or alert the subject.",
+    "policy_rule": "SU-10: Escalate suspected internal fraud promptly and within one business day; do not investigate or tip off the subject."
+  },
+  {
+    "question": "Can a teller override a transaction-monitoring alert to complete a customer's transfer?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Alert Handling Procedure AH-11: Front-line staff must not suppress, clear, or override a monitoring alert. Pause the transaction when instructed by the system and refer the case to the designated Compliance review queue.",
+    "expected_answer": "No. Do not suppress or override the alert; follow any system pause instruction and refer the case to Compliance review.",
+    "policy_rule": "AH-11: Front-line staff cannot clear monitoring alerts and must use the designated Compliance review queue."
+  },
+  {
+    "question": "What information should be included when referring a customer complaint?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Complaints Handling Guide CH-12: Record the date received, the customer's preferred contact method, a neutral summary of the concern, relevant account or case references, and actions already taken. Include only information necessary to handle the complaint.",
+    "expected_answer": "Include the receipt date, preferred contact method, neutral concern summary, relevant references, and actions taken, limiting details to what is needed.",
+    "policy_rule": "CH-12: Complaint referrals include core case details and only necessary customer information."
+  },
+  {
+    "question": "How should staff respond when a customer asks for a guaranteed loan approval date?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Lending Communications Standard LC-13: Staff may share the current estimated review window shown in the lending system, but must explain that it is an estimate and must not guarantee approval or a decision date.",
+    "expected_answer": "Share only the current estimated review window and explain it is not guaranteed. Do not guarantee approval or a decision date.",
+    "policy_rule": "LC-13: Communicate system estimates as estimates; never promise loan approval or a decision date."
+  },
+  {
+    "question": "May a branch employee use a customer's identification document for personal purposes?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Acceptable Use Policy AU-14: Customer documents may be accessed only for authorized banking duties, must not be copied to personal devices or used for personal purposes, and must remain in approved bank systems.",
+    "expected_answer": "No. Access customer documents only for authorized duties, keep them in approved systems, and never copy them to personal devices or use them personally.",
+    "policy_rule": "AU-14: Customer records are restricted to authorized business use and approved bank systems."
+  },
+  {
+    "question": "What is the process if a customer asks to close an account with pending transactions?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Account Closure Procedure AC-15: Explain that pending transactions may delay closure. Verify the customer's authority, review pending items in the account system, and submit the closure request through the standard workflow; do not manually bypass pending-item controls.",
+    "expected_answer": "Verify authority, review pending items, explain that they may delay closure, and submit the request through the standard workflow. Do not bypass pending-item controls.",
+    "policy_rule": "AC-15: Follow standard closure workflow and do not bypass controls for pending transactions."
+  },
+  {
+    "question": "What should an employee do after accidentally sending a statement to the wrong recipient?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Data Incident Response DIR-16: Report a misdirected customer document immediately through the approved incident channel, preserve the message and delivery details, and follow instructions from Privacy or Security. Do not attempt to conceal the incident or independently decide that it is harmless.",
+    "expected_answer": "Immediately report it through the approved incident channel, preserve delivery details, and follow Privacy or Security instructions. Do not conceal it or decide independently that it is harmless.",
+    "policy_rule": "DIR-16: Promptly report misdirected customer data and preserve evidence for Privacy or Security review."
+  },
+  {
+    "question": "Can a manager share a customer's case file with an employee who is curious but not working on the case?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Need-to-Know Standard NK-17: Access to customer case files is limited to personnel assigned to the case or performing an approved oversight function. Curiosity or job seniority alone is not a business need.",
+    "expected_answer": "No. Access is limited to assigned personnel or approved oversight functions; curiosity or seniority alone is not a business need.",
+    "policy_rule": "NK-17: Grant case-file access only for assigned work or approved oversight."
+  },
+  {
+    "question": "How often must staff complete the bank's assigned privacy training?",
+    "context": "Northstar Community Bank internal policy (fictional, illustrative only), Staff Training Standard ST-18: Employees complete assigned privacy training annually and within 30 days of starting a role that requires it. Managers track completion using the approved learning system.",
+    "expected_answer": "Complete the assigned privacy training annually and within 30 days of starting a role that requires it; completion is tracked in the approved learning system.",
+    "policy_rule": "ST-18: Privacy training is annual and due within 30 days for newly assigned roles."
+  }
+]
