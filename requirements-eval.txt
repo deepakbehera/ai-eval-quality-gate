@@ -1,0 +1,9 @@
+pytest==8.3.5
+deepeval==3.7.0
+# DeepEval 3.7 uses Sentry options that are not supported by Sentry 3.x.
+sentry-sdk==2.78.0
+ragas==0.2.15
+datasets==3.6.0
+openai==1.76.2
+python-dotenv==1.1.1
+pydantic==2.11.7
